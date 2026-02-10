@@ -5,6 +5,13 @@ import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 import { viteSingleFile } from "vite-plugin-singlefile";
 
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  base: "/solar-monitoring-dashboard/", // Add this exact line
+  plugins: [react()],
+})
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
